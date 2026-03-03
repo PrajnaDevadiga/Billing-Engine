@@ -2,7 +2,7 @@
 
 ## Project Overview
 
-This Python-based billing engine processes subscription and usage data to calculate monthly charges, evaluate subscription status, and generate billing outputs. The system applies business rules to determine billing amounts and subscription status transitions based on usage patterns.
+This Python-based billing engine processes subscription and usage data to calculate monthly charges, evaluate subscription status, and generate billing outputs. The system applies business rules to determine billing amounts and subscription status transitions based on usage patterns. 
 
 ## Business Rules Explanation
 
@@ -10,6 +10,14 @@ This Python-based billing engine processes subscription and usage data to calcul
 - Total data usage per subscription is aggregated for the target month (March 2024)
 - Invalid usage records (invalid dates, missing data) are skipped and logged
 - Subscriptions with no usage records default to 0 GB usage
+
+##### Logging Strategy
+
+The application uses Python's built-in logging module with:
+
+- INFO: General processing steps and summaries
+- WARNING: Invalid or skipped records
+- ERROR: Unexpected processing errors
 
 ### Billing Rules
 1. **Within Limit**: If usage ≤ usage_limit_gb → total bill = monthly_fee
