@@ -1,0 +1,92 @@
+2026-02-28 18:25:00,713 - __main__ - INFO - ============================================================
+2026-02-28 18:25:00,713 - __main__ - INFO - Subscription Billing & Status Evaluation Engine
+2026-02-28 18:25:00,713 - __main__ - INFO - ============================================================
+2026-02-28 18:25:00,713 - __main__ - INFO - Step 1: Loading subscription data...
+2026-02-28 18:25:00,713 - loader - ERROR - Subscriptions file not found: data\subscriptions.csv
+2026-02-28 18:25:00,713 - __main__ - ERROR - Fatal error during processing: [Errno 2] No such file or directory: 'data\\subscriptions.csv'
+Traceback (most recent call last):
+  File "C:\UnifyCX Internship\User Story8\src\main.py", line 67, in main
+    subscriptions = load_subscriptions(str(subscriptions_file))
+                    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\UnifyCX Internship\User Story8\src\loader.py", line 28, in load_subscriptions
+    with open(file_path, 'r', encoding='utf-8') as f:
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+FileNotFoundError: [Errno 2] No such file or directory: 'data\\subscriptions.csv'
+2026-02-28 18:29:59,322 - __main__ - INFO - ============================================================
+2026-02-28 18:29:59,322 - __main__ - INFO - Subscription Billing & Status Evaluation Engine
+2026-02-28 18:29:59,322 - __main__ - INFO - ============================================================
+2026-02-28 18:29:59,322 - __main__ - INFO - Step 1: Loading subscription data...
+2026-02-28 18:29:59,333 - loader - INFO - Loaded 30 subscriptions
+2026-02-28 18:29:59,333 - __main__ - INFO - Step 2: Loading usage data for March 2024...
+2026-02-28 18:29:59,342 - loader - WARNING - Row 43: Invalid usage_date 'invalid_date', skipping
+2026-02-28 18:29:59,342 - loader - WARNING - Row 46: Invalid usage_date '2024-03-32', skipping
+2026-02-28 18:29:59,342 - loader - WARNING - Row 47: Invalid usage_date 'not_a_date', skipping
+2026-02-28 18:29:59,342 - loader - WARNING - Row 48: Negative data_used_gb '-5.0', setting to 0
+2026-02-28 18:29:59,342 - loader - INFO - Loaded 43 usage records for 3/2024 (skipped 5 invalid/out-of-range records)
+2026-02-28 18:29:59,342 - __main__ - INFO - Step 3: Aggregating usage by subscription...
+2026-02-28 18:29:59,342 - usage_aggregator - INFO - Aggregated usage for 30 subscriptions
+2026-02-28 18:29:59,342 - __main__ - INFO - Step 4: Processing subscriptions and calculating bills...
+2026-02-28 18:29:59,342 - __main__ - INFO - Processed 27 subscriptions
+2026-02-28 18:29:59,342 - __main__ - INFO - Step 5: Generating billing output file...
+2026-02-28 18:29:59,345 - reporter - INFO - Generated billing output file: billing_output.csv with 27 records
+2026-02-28 18:29:59,345 - __main__ - INFO - Step 6: Generating billing summary...
+2026-02-28 18:29:59,345 - reporter - INFO - Generated billing summary file: billing_summary.json
+2026-02-28 18:29:59,345 - reporter - INFO - Summary: {'total_subscriptions': 27, 'active_subscriptions': 23, 'suspended_subscriptions': 4, 'cancelled_subscriptions': 0, 'total_revenue': 34523.0, 'average_bill': 1278.63}
+2026-02-28 18:29:59,345 - __main__ - INFO - ============================================================
+2026-02-28 18:29:59,345 - __main__ - INFO - Processing completed successfully!
+2026-02-28 18:29:59,345 - __main__ - INFO - Output files generated:
+2026-02-28 18:29:59,345 - __main__ - INFO -   - billing_output.csv
+2026-02-28 18:29:59,345 - __main__ - INFO -   - billing_summary.json
+2026-02-28 18:29:59,345 - __main__ - INFO - ============================================================
+2026-02-28 18:36:39,379 - __main__ - INFO - ============================================================
+2026-02-28 18:36:39,379 - __main__ - INFO - Subscription Billing & Status Evaluation Engine
+2026-02-28 18:36:39,379 - __main__ - INFO - ============================================================
+2026-02-28 18:36:39,379 - __main__ - INFO - Step 1: Loading subscription data...
+2026-02-28 18:36:39,394 - loader - INFO - Loaded 30 subscriptions
+2026-02-28 18:36:39,394 - __main__ - INFO - Step 2: Loading usage data for March 2024...
+2026-02-28 18:36:39,394 - loader - WARNING - Row 43: Invalid usage_date 'invalid_date', skipping
+2026-02-28 18:36:39,394 - loader - WARNING - Row 46: Invalid usage_date '2024-03-32', skipping
+2026-02-28 18:36:39,394 - loader - WARNING - Row 47: Invalid usage_date 'not_a_date', skipping
+2026-02-28 18:36:39,394 - loader - WARNING - Row 48: Negative data_used_gb '-5.0', setting to 0
+2026-02-28 18:36:39,394 - loader - INFO - Loaded 43 usage records for 3/2024 (skipped 5 invalid/out-of-range records)
+2026-02-28 18:36:39,394 - __main__ - INFO - Step 3: Aggregating usage by subscription...
+2026-02-28 18:36:39,394 - usage_aggregator - INFO - Aggregated usage for 30 subscriptions
+2026-02-28 18:36:39,394 - __main__ - INFO - Step 4: Processing subscriptions and calculating bills...
+2026-02-28 18:36:39,394 - __main__ - INFO - Processed 27 subscriptions
+2026-02-28 18:36:39,394 - __main__ - INFO - Step 5: Generating billing output file...
+2026-02-28 18:36:39,394 - reporter - INFO - Generated billing output file: billing_output.csv with 27 records
+2026-02-28 18:36:39,394 - __main__ - INFO - Step 6: Generating billing summary...
+2026-02-28 18:36:39,407 - reporter - INFO - Generated billing summary file: billing_summary.json
+2026-02-28 18:36:39,407 - reporter - INFO - Summary: {'total_subscriptions': 27, 'active_subscriptions': 23, 'suspended_subscriptions': 4, 'cancelled_subscriptions': 0, 'total_revenue': 34523.0, 'average_bill': 1278.63}
+2026-02-28 18:36:39,407 - __main__ - INFO - ============================================================
+2026-02-28 18:36:39,407 - __main__ - INFO - Processing completed successfully!
+2026-02-28 18:36:39,407 - __main__ - INFO - Output files generated:
+2026-02-28 18:36:39,410 - __main__ - INFO -   - billing_output.csv
+2026-02-28 18:36:39,410 - __main__ - INFO -   - billing_summary.json
+2026-02-28 18:36:39,412 - __main__ - INFO - ============================================================
+2026-03-03 09:45:29,990 - __main__ - INFO - ============================================================
+2026-03-03 09:45:29,990 - __main__ - INFO - Subscription Billing & Status Evaluation Engine
+2026-03-03 09:45:29,990 - __main__ - INFO - ============================================================
+2026-03-03 09:45:29,990 - __main__ - INFO - Step 1: Loading subscription data...
+2026-03-03 09:45:30,014 - loader - INFO - Loaded 30 subscriptions
+2026-03-03 09:45:30,014 - __main__ - INFO - Step 2: Loading usage data for March 2024...
+2026-03-03 09:45:30,020 - loader - WARNING - Row 43: Invalid usage_date 'invalid_date', skipping
+2026-03-03 09:45:30,020 - loader - WARNING - Row 46: Invalid usage_date '2024-03-32', skipping
+2026-03-03 09:45:30,021 - loader - WARNING - Row 47: Invalid usage_date 'not_a_date', skipping
+2026-03-03 09:45:30,021 - loader - WARNING - Row 48: Negative data_used_gb '-5.0', setting to 0
+2026-03-03 09:45:30,022 - loader - INFO - Loaded 43 usage records for 3/2024 (skipped 5 invalid/out-of-range records)
+2026-03-03 09:45:30,022 - __main__ - INFO - Step 3: Aggregating usage by subscription...
+2026-03-03 09:45:30,023 - usage_aggregator - INFO - Aggregated usage for 30 subscriptions
+2026-03-03 09:45:30,023 - __main__ - INFO - Step 4: Processing subscriptions and calculating bills...
+2026-03-03 09:45:30,023 - __main__ - INFO - Processed 30 subscriptions
+2026-03-03 09:45:30,024 - __main__ - INFO - Step 5: Generating billing output file...
+2026-03-03 09:45:30,025 - reporter - INFO - Generated billing output file: billing_output.csv with 30 records
+2026-03-03 09:45:30,025 - __main__ - INFO - Step 6: Generating billing summary...
+2026-03-03 09:45:30,029 - reporter - INFO - Generated billing summary file: billing_summary.json
+2026-03-03 09:45:30,030 - reporter - INFO - Summary: {'total_subscriptions': 30, 'active_subscriptions': 23, 'suspended_subscriptions': 4, 'cancelled_subscriptions': 3, 'total_revenue': 34523.0, 'average_bill': 1150.77}
+2026-03-03 09:45:30,031 - __main__ - INFO - ============================================================
+2026-03-03 09:45:30,032 - __main__ - INFO - Processing completed successfully!
+2026-03-03 09:45:30,033 - __main__ - INFO - Output files generated:
+2026-03-03 09:45:30,034 - __main__ - INFO -   - billing_output.csv
+2026-03-03 09:45:30,035 - __main__ - INFO -   - billing_summary.json
+2026-03-03 09:45:30,036 - __main__ - INFO - ============================================================
